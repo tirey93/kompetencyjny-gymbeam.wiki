@@ -1,0 +1,5 @@
+* Dodać user name do reservation response.
+* Dodać odczyt env jako secret
+* Zczytać Issuer i Audience z configa
+* Zmienić Post Register endpoint: usunać role i reservation disabled
+* Zmienić Post Loguout endpoint: czytać id z cookies
