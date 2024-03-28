@@ -3,6 +3,7 @@
 ** W requescie do bazy domyślnie Rola: User a ReservationDisabled: false
 ** Dodać endpoint w User: PUT User/123/Role uprawnienia: tylko Admin
 ** Dodać endpoint w User: PUT User/123/ReservationDisabled uprawnienia: tylko Admin
-* Dodać Fluent Validation do User: [[https://cezarywalenciuk.pl/blog/programing/walidacja-z-fluentvalidation-waspnet-core--swagger|Link]]
+* Dodać resource z domyślnym językiem angielskim i dodatkowym polskim: [[Link|https://phrase.com/blog/posts/getting-started-with-asp-net-mvc-i18n/]]
+* Dodać Fluent Validation do User: [[Link|https://cezarywalenciuk.pl/blog/programing/walidacja-z-fluentvalidation-waspnet-core--swagger]]
 * Skończyć User Command/Query Handler
 * Dodać unit testy do User/Query Handler
