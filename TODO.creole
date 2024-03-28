@@ -1,0 +1,8 @@
+
+* Zmienić Post Register endpoint: usunać role i reservation disabled
+** W requescie do bazy domyślnie Rola: User a ReservationDisabled: false
+** Dodać endpoint w User: PUT User/123/Role uprawnienia: tylko Admin
+** Dodać endpoint w User: PUT User/123/ReservationDisabled uprawnienia: tylko Admin
+* Dodać Fluent Validation do User: [[https://cezarywalenciuk.pl/blog/programing/walidacja-z-fluentvalidation-waspnet-core--swagger|Link]]
+* Skończyć User Command/Query Handler
+* Dodać unit testy do User/Query Handler

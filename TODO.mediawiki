@@ -1,3 +1,0 @@
-
-* Zmienić Post Register endpoint: usunać role i reservation disabled
-* Zmienić Post Loguout endpoint: czytać id z cookies
