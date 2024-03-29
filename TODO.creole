@@ -7,3 +7,17 @@
 * Dodać Fluent Validation do User: [[Link|https://cezarywalenciuk.pl/blog/programing/walidacja-z-fluentvalidation-waspnet-core--swagger]]
 * Skończyć User Command/Query Handler
 * Dodać unit testy do User Command/Query Handler
+* Dokończyć Authentication controller i dodać handler (wraz z implementacja) 
+** {{{Jeszcze jedna prośba, /Logout mógłby nadpisywać cookie, które mi wysyłacie przy logowaniu? Najlepiej w taki sposób, żeby była pusta wartość zamiast tokenu, albo żeby MaxAge był ustawiony na 0, a najlepiej to obie te opcje}}}
+** {{{I apropo MaxAge, to brakuje go w ciasteczku, przez co od razu jak do mnie przychodzi to jest przeterminowane
+
+Takie ustawienia ciasteczek bym proponował:
+
+{
+                   SameSite = SameSiteMode.None,
+                   Secure = true,
+                   HttpOnly = true,
+                   MaxAge = new TimeSpan(0, 15, 0)
+               });
+
+SameSite na None, no bo nie mamy skonfigurowanej wspólnej domeny, Secure na true, bo wymagane i czemu nie, HttpOnly bo bezpieczne, MaxAge bo bez niego nie zadziała, czas możecie sobie wybrać jaki chcecie, jeśli nie będzie refresh tokenu to proponuje new TimeSpan(12, 0, 0), a jak będzie refresh token to proponuję new TimeSpan(0, 15, 0)}}}
