@@ -5,6 +5,7 @@
 ** Dodać endpoint w User: PUT User/123/ReservationDisabled uprawnienia: tylko Admin
 * Get User ma być bez parametru id bo nie da się go ustalić na frontend. Id pobierać z cookies 
 * Dodać Fluent Validation do User: [[Link|https://cezarywalenciuk.pl/blog/programing/walidacja-z-fluentvalidation-waspnet-core--swagger]]
+* Dodać wszystkie statyczne strings do resource lub const
 * Skończyć User Command/Query Handler
 * Dodać unit testy do User Command/Query Handler
 * Dokończyć Authentication controller i dodać handler (wraz z implementacja) 
