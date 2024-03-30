@@ -1,5 +1,5 @@
 
-
+* wyrzucić put user
 * Get User ma być bez parametru id bo nie da się go ustalić na frontend. Id pobierać z cookies 
 * Dodać Fluent Validation do User: [[Link|https://cezarywalenciuk.pl/blog/programing/walidacja-z-fluentvalidation-waspnet-core--swagger]]
 * Dodać wszystkie statyczne strings do resource lub const
