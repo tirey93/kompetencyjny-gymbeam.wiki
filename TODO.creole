@@ -1,4 +1,5 @@
 * sprawdzić które endpointy mają podwójne napisy(np put reservation disbaled jest user/user)
+* dodać reservation disabled do response user w query handlers. Sprawdzić czy każdy element responsów w każdym query i command handlerze jest używany
 * usunąć "api" z kontrolerów
 * Dodać unit testy do User Command/Query Handler
 * Dokończyć Authentication controller i dodać handler (wraz z implementacja) 
