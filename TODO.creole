@@ -1,6 +1,7 @@
 
-* Dodać wszystkie statyczne strings do resource lub const
-* Skończyć User Command/Query Handler
 * Dodać unit testy do User Command/Query Handler
 * Dokończyć Authentication controller i dodać handler (wraz z implementacja) 
 ** {{{Jeszcze jedna prośba, /Logout mógłby nadpisywać cookie, które mi wysyłacie przy logowaniu? Najlepiej w taki sposób, żeby była pusta wartość zamiast tokenu, albo żeby MaxAge był ustawiony na 0, a najlepiej to obie te opcje}}}
+* Zrobić Activity Command/Query Handler
+* Zrobić Reservation Command/Query Handler
+* Zrobić Enrollment Query Handler
