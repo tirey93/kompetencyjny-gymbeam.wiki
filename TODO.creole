@@ -8,5 +8,7 @@
 ** Post
 ** Put
 ** Delete
+** FluentValidation
+
 * Zrobić Reservation Command/Query Handler
 * Zrobić Enrollment Query Handler
