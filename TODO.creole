@@ -3,7 +3,6 @@
 * Dokończyć Authentication controller i dodać handler (wraz z implementacja) 
 ** {{{Jeszcze jedna prośba, /Logout mógłby nadpisywać cookie, które mi wysyłacie przy logowaniu? Najlepiej w taki sposób, żeby była pusta wartość zamiast tokenu, albo żeby MaxAge był ustawiony na 0, a najlepiej to obie te opcje}}}
 * Zrobić Activity Command/Query Handler
-** Get(id)
 ** Post
 ** Put
 ** Delete
