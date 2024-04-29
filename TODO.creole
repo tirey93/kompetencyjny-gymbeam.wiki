@@ -3,3 +3,4 @@
 
 * Zrobić Reservation Command/Query Handler
 * Zrobić Enrollment Query Handler
+* Nadpisywać Token po zmianie User role
